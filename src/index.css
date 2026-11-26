@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #FAF8F3;
+    color: #59666A;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    color: #263B46;
+    font-weight: 700;
+  }
+}
+
+/* Custom soft scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF8F3;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D5E2DB;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A8C7B5;
+}
+
+/* Priority card highlights */
+.triage-red {
+  background-color: #FEE2E2;
+  border-color: #FCA5A5;
+  color: #991B1B;
+}
+
+.triage-orange {
+  background-color: #FFEDD5;
+  border-color: #FDBA74;
+  color: #9A3412;
+}
+
+.triage-yellow {
+  background-color: #FEF3C7;
+  border-color: #FDE047;
+  color: #92400E;
+}
+
+.triage-green {
+  background-color: #D1FAE5;
+  border-color: #6EE7B7;
+  color: #065F46;
+}
+
+.triage-blue {
+  background-color: #E0F2FE;
+  border-color: #7DD3FC;
+  color: #0369A1;
+}
